@@ -1,127 +1,134 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ayudarte | Teatro Educativo</title>
-  <link rel="stylesheet" href="css/style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <title>Ayudarte | Capacitaciones para Escuelas</title>
+
+    <!-- SEO -->
+    <meta name="description" content="Capacitaciones para escuelas secundarias sobre ludopatía adolescente, inserción laboral y prevención de la violencia de género.">
+    <meta name="keywords" content="capacitaciones escuelas, ludopatía adolescentes, violencia de género, inserción laboral secundaria">
+    <meta name="author" content="Ayudarte">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="img/favicon1.png" type="image/png">
 </head>
 <body>
 
 <header class="hero">
-  <div class="hero-content">
-    <h1>Ayudarte</h1>
-    <p class="slogan">Teatro que educa, forma y transforma.</p>
-    <a href="#contacto" class="btn-primary">Solicitar información</a>
-  </div>
+    <div class="logo-container">
+        <img src="img/ayudarte-logo.png" alt="Logo Ayudarte" class="logo">
+        <h1>AYUDARTE</h1>
+    </div>
+
+    <h2 class="headline">
+        Capacitaciones para alumnos y docentes de escuelas secundarias sobre problemáticas actuales.
+    </h2>
+
+    <p class="subtitle">
+        Diseñamos capacitaciones dinámicas y profesionalizadas para abordar problemáticas actuales que atraviesan tanto a los adolescentes como a las instituciones educativas.
+    </p>
+
+    <a href="#contacto" class="cta-btn">Solicitar información</a>
 </header>
 
-<section class="about">
-  <h2>¿Qué hacemos?</h2>
-  <p>
-    En Ayudarte trabajamos a través del teatro educativo temas fundamentales como los derechos laborales,
-    las entrevistas de trabajo y la ludopatía. Cada obra abre el diálogo para luego dar paso a una capacitación
-    guiada por un abogado laboralista profesional.
-  </p>
-</section>
 
-<section class="metodologia">
-  <h2>Nuestra forma de trabajo</h2>
-  <div class="grid-fotos">
-    <div class="card">
-      <img src="img/obrita.png" alt="Escena teatral">
-      <p>Obras teatrales dinámicas que generan identificación y reflexión.</p>
-    </div>
-    <div class="card">
-      <img src="img/capaci.png" alt="Capacitación">
-      <p>Capacitación profesional posterior con orientación práctica.</p>
-    </div>
-    <div class="card">
-      <img src="img/partici.png" alt="Participación estudiantil">
-      <p>Espacios de diálogo participativo para estudiantes y docentes.</p>
-    </div>
-  </div>
-</section>
+<!-- BENEFICIOS -->
+<section class="benefits reveal">
+    <h2>¿Por qué elegir Ayudarte?</h2>
 
-<section class="testimonios">
-  <h2>Devoluciones</h2>
-  <div class="videos-testimonios">
+    <div class="benefit-grid">
+        <div>
+            <h3>✔ Enfoque Profesional</h3>
+            <p>Profesionales especializados con experiencia en territorio educativo.</p>
+        </div>
 
-    <div class="video-card">
-      <video controls>
-        <source src="img/vid3.mp4" type="video/mp4">
-        Tu navegador no soporta video.
-      </video>
-      <blockquote>
-        "Una experiencia transformadora para nuestros alumnos."
-        <span>- Docente Nivel Secundario</span>
-      </blockquote>
+        <div>
+            <h3>✔ Metodología Activa</h3>
+            <p>Trabajo participativo, dinámico y adaptado a adolescentes. Capaces de mantener su atención.</p>
+        </div>
+
+        <div>
+            <h3>✔ Impacto Medible</h3>
+            <p>Evaluaciones y devolución institucional posterior.</p>
+        </div>
+
+        <div>
+            <h3>✔ Adaptable a cada institución</h3>
+            <p>Personalizamos cada jornada según las necesidades del colegio.</p>
+        </div>
     </div>
-
-    <div class="video-card">
-      <video controls>
-        <source src="img/vid2.mp4" type="video/mp4">
-      </video>
-      <blockquote>
-        "La combinación de teatro y capacitación legal es brillante."
-        <span>- Equipo Directivo</span>
-      </blockquote>
-    </div>
-
-    <div class="video-card">
-      <video controls>
-        <source src="img/vid1.mp4" type="video/mp4">
-      </video>
-      <blockquote>
-        "Claro, didáctico y profundamente necesario."
-        <span>- Orientadora Pedagógica</span>
-      </blockquote>
-    </div>
-
-  </div>
 </section>
 
 
-<section class="equipo">
-  <h2>Quiénes Somos</h2>
-  <div class="director">
-    <img src="img/sergio.png" alt="Director">
-    <h3>dAMIAN tOQUINHO</h3>
-    <p>Director de las obras y coordinador de la capacitación. Abogado laboralista con amplia experiencia en formación educativa.</p>
-  </div>
+<!-- PROGRAMAS -->
+<section class="programs reveal">
+    <h2>Nuestras Capacitaciones</h2>
 
-  <div class="actores">
-    <div class="actor">
-      <img src="img/moni.png" alt="Actor 1">
-      <h4>Actriz / Monica Pagano </h4>
+    <div class="cards">
+
+        <div class="card" onclick="navigate('juzgados.html')">
+            <h3>Juzgados</h3>
+            <p>Prevención y concientización sobre ludopatía adolescente.</p>
+        </div>
+
+        <div class="card" onclick="navigate('entrevista.html')">
+            <h3>La Entrevista</h3>
+            <p>Inserción laboral, entrevista de trabajo y derechos laborales.</p>
+        </div>
+
+        <div class="card" onclick="navigate('acoso.html')">
+            <h3>El Acoso</h3>
+            <p>Prevención de la violencia de género y construcción de vínculos sanos.</p>
+        </div>
+
+        <div class="card" onclick="navigate('nosotros.html')">
+            <h3>Sobre Nosotros</h3>
+            <p>Equipo y metodología de trabajo.</p>
+        </div>
+
     </div>
-    <div class="actor">
-      <img src="img/GALGO1308.jpg" alt="Actor 2">
-      <h4>Actor más capo / Matias Torres</h4>
-    </div>
-    <div class="actor">
-      <img src="img/nestor.png" alt="Actor 3">
-      <h4>Actor / Nestor Rodriguez</h4>
-    </div>
-  </div>
 </section>
 
-<section id="contacto" class="contacto">
-  <h2>Contacto</h2>
-  <p>¿Querés llevar Ayudarte a tu institución? Escribinos para recibir información y presupuesto.</p>
-  <form>
-    <input type="text" placeholder="Nombre" required>
-    <input type="email" placeholder="Correo electrónico" required>
-    <textarea placeholder="Mensaje" required></textarea>
-    <button type="submit" class="btn-primary">Enviar mensaje</button>
-  </form>
-</section>
 
-<footer>
-  <p>© 2026 Ayudarte - Teatro Educativo</p>
+<!-- CONTACTO -->
+<footer id="contacto">
+
+    <div class="contact reveal">
+        <h2>Contacto</h2>
+        <p>Solicitá una reunión institucional sin compromiso.</p>
+
+        <form id="contactForm">
+            <input type="text" placeholder="Nombre o Institución" required>
+            <input type="email" placeholder="Email institucional" required>
+            <textarea placeholder="Mensaje" required></textarea>
+            <button type="submit">Enviar consulta</button>
+        </form>
+    </div>
+
+
+    <!-- CONFIAN EN NOSOTROS -->
+    <div class="trusted reveal">
+        <h3>Confían en Nosotros</h3>
+
+        <div class="carousel">
+            <div class="carousel-track">
+                <img src="logo1.png">
+                <img src="logo2.png">
+                <img src="logo3.png">
+                <img src="logo4.png">
+                <img src="logo1.png">
+                <img src="logo2.png">
+                <img src="logo3.png">
+                <img src="logo4.png">
+            </div>
+        </div>
+    </div>
+
+    <p class="copy">© 2026 Ayudarte | Todos los derechos reservados</p>
+
 </footer>
 
-<script src="script.js"></script>
+<script src="js/script.js"></script>
 </body>
 </html>
